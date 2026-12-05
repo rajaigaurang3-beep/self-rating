@@ -1,0 +1,26 @@
+{
+  "name": "self-rating",
+  "version": "1.0.0",
+  "description": "Claude Code skill: Claude rates its own most recent work from 1 to 10 and replies with only the number.",
+  "bin": {
+    "self-rating": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "agent-skills",
+    "self-evaluation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajaigaurang3-beep/self-rating.git"
+  },
+  "homepage": "https://github.com/rajaigaurang3-beep/self-rating#readme",
+  "author": "rajaigaurang3-beep",
+  "license": "MIT"
+}

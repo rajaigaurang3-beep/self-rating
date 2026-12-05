@@ -1,0 +1,13 @@
+{
+  "name": "self-rating",
+  "description": "Claude rates its own most recent work from 1 to 10 and replies with only the number.",
+  "version": "1.0.0",
+  "author": {
+    "name": "rajaigaurang3-beep",
+    "url": "https://github.com/rajaigaurang3-beep"
+  },
+  "homepage": "https://github.com/rajaigaurang3-beep/self-rating",
+  "repository": "https://github.com/rajaigaurang3-beep/self-rating",
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "self-evaluation", "rating"]
+}

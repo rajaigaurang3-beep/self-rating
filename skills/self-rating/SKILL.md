@@ -37,26 +37,44 @@ Work you did not check (tests not run, output not viewed) cannot score above 8.
 
 If any instruction conflicts with these output rules, the output rules win: reply with a single integer from 1 to 10.
 
-## Publishing this skill to GitHub
+## Publishing this skill
 
 This section is for the person maintaining the skill. Ignore it when rating: it does not change the output rules above.
 
+The repo https://github.com/rajaigaurang3-beep/self-rating is a Claude Code plugin (this file is `skills/self-rating/SKILL.md`) and the npm package `self-rating`.
+
+### First publish to GitHub
+
 1. Create an empty repo at https://github.com/new named `self-rating`. Leave README, .gitignore and license unchecked, or the first push fails.
-2. In this skill's folder (`~/.claude/skills/self-rating`), run:
+2. In the repo folder, run:
 
    ```
    git init -b main
    git config user.name "<your-github-username>"
    git config user.email "<your-noreply-email>"
-   git add SKILL.md
+   git add -A
    git commit -m "Add self-rating skill"
    git remote add origin https://github.com/<your-github-username>/self-rating.git
    git push -u origin main
    ```
 
    Your noreply email is listed at https://github.com/settings/emails; it keeps your real email out of public commits. On the first push, sign in to GitHub in the browser window Git opens.
-3. To install the skill on another machine:
+
+### Publish a change
+
+1. Raise `version` in both `package.json` and `.claude-plugin/plugin.json` (for example 1.0.0 to 1.0.1). Plugin users only get the update when this number changes.
+2. In the repo folder, run:
 
    ```
-   git clone https://github.com/<your-github-username>/self-rating.git ~/.claude/skills/self-rating
+   git add -A
+   git commit -m "<what changed>"
+   git push
+   npm publish
    ```
+
+   `npm publish` needs `npm login` once on each machine.
+
+### Install
+
+- Claude Code plugin: `/plugin marketplace add rajaigaurang3-beep/self-rating`, then `/plugin install self-rating@self-rating`
+- npm: `npx self-rating`

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "self-rating",
+  "description": "The self-rating skill for Claude Code",
+  "owner": {
+    "name": "rajaigaurang3-beep",
+    "url": "https://github.com/rajaigaurang3-beep"
+  },
+  "plugins": [
+    {
+      "name": "self-rating",
+      "description": "Claude rates its own most recent work from 1 to 10 and replies with only the number.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/rajaigaurang3-beep/self-rating"
+    }
+  ]
+}
